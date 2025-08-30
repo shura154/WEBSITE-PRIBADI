@@ -1,0 +1,22 @@
+body {
+      font-family: 'Inter', sans-serif;
+    }
+
+     .flex {
+      display: flex;
+      justify-content: center;   /* Tengah horizontal */
+      align-items: center;       /* Tengah vertikal */
+      height: 100vh;             /* Full layar */
+      font-size: 3rem;           /* Ukuran icon */
+      color: #FFD700;            /* text-yellow-500 */
+    }
+
+    .wa-link {
+      color: #25D366;            /* Hijau WhatsApp */
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .wa-link:hover {
+      transform: scale(1.2);     /* Efek zoom saat hover */
+    }
